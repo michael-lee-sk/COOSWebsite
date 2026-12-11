@@ -266,13 +266,13 @@ img {
 }
 
 .nav__inner {
-  max-width: 1440px;
+  max-width: 1200px;
   margin: 0 auto;
   height: 68px;
-  padding: 0 150px;
+  padding: 0 24px;
   display: flex;
   align-items: center;
-  gap: 0;
+  gap: 32px;
 }
 
 .brand {
@@ -290,20 +290,23 @@ img {
 
 .brand-logo {
   display: block;
-  width: 126px;
-  height: auto;
+  width: 32px;
+  height: 40px;
+  object-fit: contain;
   flex-shrink: 0;
+}
+
+.brand--text {
+  gap: 11px;
 }
 
 .menu {
   display: flex;
   align-items: center;
-  justify-content: flex-end;
-  gap: clamp(14px, 1.8vw, 28px);
+  gap: 2px;
   height: 100%;
   flex: 1;
   min-width: 0;
-  margin-left: auto;
 }
 
 .item {
@@ -355,6 +358,46 @@ img {
   align-items: center;
   gap: 10px;
   flex-shrink: 0;
+}
+
+.nav-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 0 1 160px;
+  min-width: 110px;
+  padding: 8px 11px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  color: var(--ink-soft);
+  background: var(--cream);
+}
+
+.nav-search svg {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 auto;
+}
+
+.nav-search input {
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  color: var(--ink);
+  background: transparent;
+  font: inherit;
+  font-size: 14px;
+}
+
+.nav-search:focus-within {
+  border-color: var(--coral);
+  outline: 2px solid rgba(196, 85, 26, .2);
+}
+
+.nav-search--mobile {
+  display: none;
 }
 
 .btn-ghost {
@@ -504,6 +547,11 @@ img {
     padding: 0 18px
   }
 
+  .nav-search {
+    flex-basis: 125px;
+    min-width: 100px;
+  }
+
   .brand {
     font-size: 15px
   }
@@ -533,10 +581,11 @@ img {
   }
 }
 
-@media(max-width:720px) {
+@media(max-width:1024px) {
 
   .menu,
-  .actions {
+  .actions,
+  .nav-search:not(.nav-search--mobile) {
     display: none
   }
 
@@ -558,6 +607,13 @@ img {
     transform: translateX(100%);
     transition: transform .25s;
     z-index: 99
+  }
+
+  .nav-search--mobile {
+    display: flex;
+    width: 100%;
+    min-width: 0;
+    margin-bottom: 12px;
   }
 
   .mobile.open {
@@ -624,6 +680,32 @@ img {
     display: block;
     font-size: 12.5px;
     color: var(--ink-soft)
+  }
+
+  .m-cta {
+    display: flex;
+    gap: 10px;
+    margin-top: 22px;
+  }
+
+  .m-cta a {
+    flex: 1;
+    padding: 13px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+  }
+
+  .m-cta .g {
+    color: var(--ink);
+    background: var(--cream-2);
+  }
+
+  .m-cta .s {
+    color: var(--cream);
+    background: var(--coral);
   }
 
   .m-body .grp {
@@ -1066,6 +1148,7 @@ img {
 
 #whatson.section {
   padding-top: 48px;
+  padding-bottom: 48px;
 }
 
 #whatson .section-header {
