@@ -1,7 +1,8 @@
 <header class="nav">
     <div class="nav__inner">
-      <a class="brand" href="index.html">
-        <img class="brand-logo" src="../images/coos-logo.png" alt="Church of Our Saviour" />
+      <a class="brand brand--text" href="index.html">
+        <img class="brand-logo" src="../logo.png" alt="">
+        COOS
       </a>
       <nav class="menu" aria-label="Main navigation">
         <div class="item" data-menu>
@@ -87,10 +88,18 @@
           </div>
         </div>
       </nav>
+      <label class="nav-search">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.6" /><path d="m13 13 4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" /></svg>
+        <input type="search" aria-label="Search" placeholder="Search">
+      </label>
       <button type="button" class="burger" aria-label="Menu" aria-expanded="false" aria-controls="coos-mobile-menu" data-burger><span></span><span></span><span></span></button>
     </div>
   </header>
   <div class="mobile" id="coos-mobile-menu" data-mobile>
+    <label class="nav-search nav-search--mobile">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.6" /><path d="m13 13 4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" /></svg>
+      <input type="search" aria-label="Search" placeholder="Search">
+    </label>
     <div class="m-sec"><a class="m-link" href="newcomer.html">I'm New</a></div>
     <div class="m-sec"><button type="button">Connect <svg viewBox="0 0 12 12">
           <path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" />

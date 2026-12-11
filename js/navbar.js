@@ -1,13 +1,12 @@
 /* Shared navigation for the pages in html/. Serve through Live Server or HTTP. */
 (() => {
   const host = document.querySelector('[data-navbar]');
-  if (!host) return;
   const source = new URL('../html/partials/navbar.html', document.currentScript.src);
 
   function initialize(header, mobile) {
     const items = [...header.querySelectorAll('[data-menu]')];
     const burger = header.querySelector('[data-burger]');
-    const desktop = window.matchMedia('(min-width: 721px)');
+    const desktop = window.matchMedia('(min-width: 1025px)');
 
     function setMenu(item, open) {
       item.classList.toggle('open', open);
@@ -108,5 +107,11 @@
       console.error('Could not load the shared navbar. Use Live Server or an HTTP server.', error);
     }
   }
-  load();
+  if (host) {
+    load();
+  } else {
+    const header = document.querySelector('header.nav');
+    const mobile = document.querySelector('[data-mobile]');
+    if (header && mobile) initialize(header, mobile);
+  }
 })();
