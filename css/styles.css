@@ -2140,6 +2140,7 @@ html{scroll-padding-top:82px}
 .homepage-v2 #services .map-link:hover { background: var(--bg-subtle); }
 .homepage-v2 .ministry-content { gap: 0; }
 .homepage-v2 .ministry-action { display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 48px; margin-top: auto; padding: 20px 0 4px; font-size: 16px; font-weight: 600; color: var(--accent-hover); }
+.homepage-v2 #church .community-more-link { display: inline-flex; justify-content: center;}
 .homepage-v2 .subministry-list { padding-bottom: 20px; }
 .homepage-v2 .ministry-action:hover { text-decoration: underline; text-underline-offset: 4px; }
 @media (max-width: 600px) {
