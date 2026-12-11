@@ -2037,9 +2037,15 @@ html{scroll-padding-top:82px}
 .homepage-v2 .hero-welcome .wrap{max-width:1280px;display:flex;flex-direction:column;align-items:flex-end;text-align:right;padding:clamp(32px,5vw,68px) clamp(24px,4vw,48px)}
 .homepage-v2 .hero-welcome__title{margin:0;color:#fff;font-size:clamp(28px,3vw,44px);line-height:1.15;letter-spacing:-.04em;text-shadow:0 2px 16px rgba(0,0,0,.8)}
 .homepage-v2 .hero-welcome .cta-row{align-items:flex-end;gap:12px;margin-top:22px;max-width:100%}
-.homepage-v2 .hero-welcome .btn{pointer-events:auto;width:250px;max-width:100%;min-height:46px;padding:12px 20px;gap:16px;border-radius:999px;font-size:14px}
+.homepage-v2 .hero-welcome .btn{pointer-events:auto;width:fit-content;min-width:250px;max-width:100%;min-height:46px;padding:16px 28px;gap:16px;border-radius:999px;font-size:14px;white-space:normal}
 .homepage-v2 .hero-welcome .btn-dark{background:rgba(20,19,16,.65);border:1px solid rgba(255,255,255,.8);color:#fff}
 .homepage-v2 .hero-welcome .btn-dark:hover{background:rgba(20,19,16,.85)}
+.homepage-v2 .featured-event{position:absolute;z-index:2;bottom:clamp(24px,4vw,48px);left:clamp(24px,calc((100% - 1180px)/2),160px);width:min(520px,calc(100% - 48px));padding:20px 22px;border:1px solid rgba(255,255,255,.22);border-radius:14px;background:rgba(33,30,26,.84);color:#fff;backdrop-filter:blur(12px)}
+.homepage-v2 .featured-event__inner{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.homepage-v2 .featured-event__label{margin:0 0 6px;color:#e3b59e;font-size:10px;font-weight:800;letter-spacing:.17em}
+.homepage-v2 .featured-event__title{margin:0;font-size:clamp(22px,2.4vw,30px);line-height:1.15;letter-spacing:-.03em}
+.homepage-v2 .featured-event__link{display:inline-flex;align-items:center;gap:18px;padding:13px 20px;border:1px solid rgba(255,255,255,.7);border-radius:999px;color:#fff;text-decoration:none;font-size:14px;font-weight:650;white-space:nowrap;transition:background .2s}
+.homepage-v2 .featured-event__link:hover{background:rgba(255,255,255,.12)}
 .homepage-v2 .welcome-statement h1{color:var(--editorial-ink);font-size:clamp(36px,5.2vw,78px);font-weight:600;letter-spacing:-.05em;line-height:1.1;margin:0;max-width:17ch;text-wrap:balance}
 .homepage-v2 .welcome-statement h1 em{font-family:Georgia,serif;font-weight:400;color:#b56e50}
 .homepage-v2 .welcome-statement .welcome-intro{max-width:49ch;margin:28px 0 0;font-size:18px;line-height:1.8;color:#5f5a54}
@@ -2103,6 +2109,8 @@ html{scroll-padding-top:82px}
 @keyframes coosTrack{0%,100%{transform:scaleY(.5)}50%{transform:scaleY(1)}}
 @media(max-width:800px){
  .homepage-v2 .cinematic-hero{min-height:620px;height:calc(100svh - 68px)}
+ .homepage-v2 .featured-event{left:24px;width:calc(100% - 48px);padding:18px}
+ .homepage-v2 .featured-event__inner{align-items:flex-start;flex-direction:column;gap:14px}
  .homepage-v2 .welcome-statement__grid{grid-template-columns:1fr;gap:20px}
  .homepage-v2 .welcome-statement{padding:64px 24px 32px}
  .homepage-v2 .welcome-statement .section-overline{margin:0;padding-top:0}
